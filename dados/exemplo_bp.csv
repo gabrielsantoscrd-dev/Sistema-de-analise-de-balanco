@@ -1,0 +1,27 @@
+Código;Descrição;2023;2024;2025
+1;Ativo Total;600.000,00;700.000,00;800.000,00
+1.1;Ativo Circulante;320.000,00;400.000,00;480.000,00
+1.1.1;Caixa e Equivalentes de Caixa;50.000,00;60.000,00;40.000,00
+1.1.2;Aplicações Financeiras de Curto Prazo;30.000,00;40.000,00;20.000,00
+1.1.3;Contas a Receber;120.000,00;150.000,00;210.000,00
+1.1.4;Estoques;100.000,00;130.000,00;180.000,00
+1.1.5;Outros Ativos Circulantes;20.000,00;20.000,00;30.000,00
+1.2;Ativo Não Circulante;280.000,00;300.000,00;320.000,00
+1.2.1;Realizável a Longo Prazo;30.000,00;30.000,00;40.000,00
+1.2.2;Investimentos;20.000,00;20.000,00;20.000,00
+1.2.3;Imobilizado;200.000,00;220.000,00;240.000,00
+1.2.4;Intangível;30.000,00;30.000,00;20.000,00
+2;Passivo e Patrimônio Líquido;600.000,00;700.000,00;800.000,00
+2.1;Passivo Circulante;200.000,00;250.000,00;360.000,00
+2.1.1;Fornecedores;80.000,00;100.000,00;120.000,00
+2.1.2;Empréstimos e Financiamentos de Curto Prazo;50.000,00;60.000,00;130.000,00
+2.1.3;Obrigações Trabalhistas;30.000,00;35.000,00;40.000,00
+2.1.4;Obrigações Tributárias;25.000,00;30.000,00;35.000,00
+2.1.5;Outros Passivos Circulantes;15.000,00;25.000,00;35.000,00
+2.2;Passivo Não Circulante;100.000,00;120.000,00;110.000,00
+2.2.1;Empréstimos e Financiamentos de Longo Prazo;100.000,00;110.000,00;100.000,00
+2.2.2;Outras Obrigações de Longo Prazo;-;10.000,00;10.000,00
+2.3;Patrimônio Líquido;300.000,00;330.000,00;330.000,00
+2.3.1;Capital Social;200.000,00;200.000,00;200.000,00
+2.3.2;Reservas;50.000,00;60.000,00;60.000,00
+2.3.3;Lucros ou Prejuízos Acumulados;50.000,00;70.000,00;70.000,00

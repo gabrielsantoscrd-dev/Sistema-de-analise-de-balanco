@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Material de terceiros: não distribuir junto com o produto
+principais_fórmulas_análise_balanço.pdf
